@@ -66,10 +66,10 @@ flowchart LR
 
 <!--RECENT_ACTIVITY:start-->
 - Pushed updates to [ryohgicc/jikeusernotes](https://github.com/ryohgicc/jikeusernotes)
-- Starred [larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)
-- Starred [sinyu1012/token-yearbook-lumen](https://github.com/sinyu1012/token-yearbook-lumen)
 - Pushed updates to [ryohgicc/jikeusernotes](https://github.com/ryohgicc/jikeusernotes)
-- Pushed updates to [ryohgicc/jikeusernotes](https://github.com/ryohgicc/jikeusernotes)
+- Created something in [ryohgicc/jikeusernotes](https://github.com/ryohgicc/jikeusernotes)
+- Worked on a pull request in [ryohgicc/jikeusernotes](https://github.com/ryohgicc/jikeusernotes)
+- Worked on a pull request in [ryohgicc/jikeusernotes](https://github.com/ryohgicc/jikeusernotes)
 <!--RECENT_ACTIVITY:end-->
 
 <!--
