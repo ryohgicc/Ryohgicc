@@ -59,16 +59,16 @@ flowchart LR
 <!--SNAPSHOT:start-->
 | Public repos | Stars earned | Followers | Main languages |
 | ---: | ---: | ---: | --- |
-| 29 | 38 | 7 | JavaScript, Swift, TypeScript, Python, HTML |
+| 30 | 38 | 7 | JavaScript, Swift, TypeScript, Python, HTML |
 <!--SNAPSHOT:end-->
 
 ### Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
+- Created something in [ryohgicc/eyeprotect](https://github.com/ryohgicc/eyeprotect)
 - Pushed updates to [ryohgicc/jikeusernotes](https://github.com/ryohgicc/jikeusernotes)
 - Pushed updates to [ryohgicc/jikeusernotes](https://github.com/ryohgicc/jikeusernotes)
 - Created something in [ryohgicc/jikeusernotes](https://github.com/ryohgicc/jikeusernotes)
-- Worked on a pull request in [ryohgicc/jikeusernotes](https://github.com/ryohgicc/jikeusernotes)
 - Worked on a pull request in [ryohgicc/jikeusernotes](https://github.com/ryohgicc/jikeusernotes)
 <!--RECENT_ACTIVITY:end-->
 
