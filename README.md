@@ -65,11 +65,11 @@ flowchart LR
 ### Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
+- Starred [JohnnyClaudeCh/dota2-midway-antiques](https://github.com/JohnnyClaudeCh/dota2-midway-antiques)
 - Pushed updates to [ryohgicc/eyeprotect](https://github.com/ryohgicc/eyeprotect)
 - Created something in [ryohgicc/eyeprotect](https://github.com/ryohgicc/eyeprotect)
 - Pushed updates to [ryohgicc/jikeusernotes](https://github.com/ryohgicc/jikeusernotes)
 - Pushed updates to [ryohgicc/jikeusernotes](https://github.com/ryohgicc/jikeusernotes)
-- Created something in [ryohgicc/jikeusernotes](https://github.com/ryohgicc/jikeusernotes)
 <!--RECENT_ACTIVITY:end-->
 
 <!--
